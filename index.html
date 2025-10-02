@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+    
+     <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <script src="https://kit.fontawesome.com/91eada0414.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+<body>
+    
+    <div class="  login w-50 h-100  mx-auto mt-5">
+
+           <h1 class=" title text-center pt-5">Smart Login System</h1>
+        
+            <div class=" d-flex justify-content-center pb-4">
+        
+                <input type="email" onkeyup="ValidateNameInput()" id="input1" class=" item form-control w-75" required placeholder="Enter your email"/>
+              
+              
+            </div>
+              <p id="demo" class="text-danger fw-bold my-4 d-none text-center">enter your emails addres with the first  capital latter</p>
+
+
+
+             <div class=" d-flex justify-content-center pb-4">
+        
+                <input type="password"  onkeyup="ValidateNameInput2()"  id="myinput" class=" item form-control w-75 " required placeholder="Enter your password"/>
+            </div>
+            <p id="myid" class="text-danger fw-bold my-4 d-none text-center"> enter your 6 number and char</p>
+
+
+           <div class="text-center">
+             <button id="button1" class="  w-75 mb-4  py-1">Login</button>
+           </div>
+
+            <p class="text-center text-white fs-5 pb-5">Don’t have an account? Sign Up</p>
+
+
+
+        
+    </div>
+
+
+
+
+
+
+
+
+
+
+     <script src="./js/main.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
